@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SpaceOptions Materials Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+
+<div id="loginCard" class="card">
+  <h2>SPACEOPTIONS MATERIAL PORTAL</h2>
+  <input type="text" id="contractorId" placeholder="Contractor ID">
+  <input type="password" id="pin" placeholder="PIN">
+  <button onclick="login()">LOGIN</button>
+  <p id="loginError"></p>
+</div>
+
+<div id="dashboard" class="hidden">
+  <div class="topbar">
+    <span id="welcome"></span>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <div class="button-grid">
+    <button onclick="showPage('take')">TAKE MATERIALS</button>
+    <button onclick="showPage('order')">ORDER MATERIALS</button>
+    <button onclick="showPage('inventory')">VIEW INVENTORY</button>
+    <button id="adminBtn" onclick="showPage('admin')" class="hidden">ADMIN PANEL</button>
+  </div>
+
+  <div id="content"></div>
+</div>
+
+</body>
+</html>
